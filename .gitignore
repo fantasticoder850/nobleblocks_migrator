@@ -1,0 +1,6 @@
+/target
+
+.env
+nobleblocks_preprint_db.sql
+nobleblocks_db.sql
+updated_nobleblocks_preprint_db.sql
